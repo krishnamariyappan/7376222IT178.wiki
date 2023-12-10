@@ -22,5 +22,10 @@
 
 <img width="960" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/290deee6-5756-42b4-ab9f-d9103f08e912">
 
+6.install git and run git --version
+
+<img width="621" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/b1be2cfa-41d3-494e-85a3-a70d1a904db0">
+
+
 
 
