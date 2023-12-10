@@ -14,3 +14,8 @@
 
 <img width="954" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/37d81bb8-a590-4881-a0ee-04f16001174c">
 
+4.to print a rollno and name in ANGULAR
+
+<img width="960" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/bfca524f-b9be-49f6-8155-50cfdb43b46b">
+
+
