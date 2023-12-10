@@ -18,4 +18,9 @@
 
 <img width="960" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/bfca524f-b9be-49f6-8155-50cfdb43b46b">
 
+5.to print Hello World-rollno-name
+
+<img width="960" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/290deee6-5756-42b4-ab9f-d9103f08e912">
+
+
 
