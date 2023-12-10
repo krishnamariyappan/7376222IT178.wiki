@@ -10,7 +10,7 @@
 
 
 
-3.To print a helloworld,name and rollno in node js
+3.To print a helloworld, name and rollno in node js
 
 <img width="954" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/37d81bb8-a590-4881-a0ee-04f16001174c">
 
