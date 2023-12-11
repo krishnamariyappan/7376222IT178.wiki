@@ -44,6 +44,8 @@ output
 10.insert a data
 
 <img width="959" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/db99a9c8-5123-4ed2-9a19-2e6eb60c83b7">
+<img width="960" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/a3733cf0-1ed5-4a2c-be5e-8afcd6c749bd">
+
 
 
 
