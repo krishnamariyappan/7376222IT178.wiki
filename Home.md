@@ -37,6 +37,16 @@ output
 
 <img width="944" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/7e9b05ea-70c9-42e0-ae5c-47d655fa9878">
 
+9.creating a database in mongodb
+
+<img width="867" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/7c1cb962-1d49-4d3c-af79-f9545d47d313">
+
+10.insert a data
+
+<img width="959" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/db99a9c8-5123-4ed2-9a19-2e6eb60c83b7">
+
+
+
 
 
 
