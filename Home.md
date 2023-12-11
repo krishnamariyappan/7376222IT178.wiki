@@ -46,6 +46,15 @@ output
 <img width="959" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/db99a9c8-5123-4ed2-9a19-2e6eb60c83b7">
 <img width="960" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/a3733cf0-1ed5-4a2c-be5e-8afcd6c749bd">
 
+11.creating a nodejs-express-mongodb and creating a package.json
+
+<img width="809" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/41cf47e1-b0a9-4827-b8ca-e8d524dd1940">
+
+npm install mongoose --save
+
+<img width="809" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/fd131742-8c74-4d42-be94-2791124da5ad">
+
+
 
 
 
