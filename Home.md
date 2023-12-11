@@ -52,7 +52,11 @@ output
 
 npm install mongoose --save
 
-<img width="809" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/fd131742-8c74-4d42-be94-2791124da5ad">
+<img width="960" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/d14f09ed-046b-4fd9-9743-3cb491b518e5">
+
+12.print name and roll no in express(backend)
+
+<img width="960" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/fcfae4a2-bb6c-4b71-be16-a628092393bb">
 
 
 
