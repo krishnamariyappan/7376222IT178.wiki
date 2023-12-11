@@ -26,6 +26,16 @@
 
 <img width="621" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/b1be2cfa-41d3-494e-85a3-a70d1a904db0">
 
+7.assessment
+<img width="832" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/44b44af4-aaef-4e40-aac6-76e7a144152b">
+output
+<img width="960" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/0b9bff16-714b-454d-8dba-8297b90d626b">
+
+8.Insatalling a mongodb compass
+
+<img width="927" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/4e67473d-862f-4fad-b1fd-8267224181f2">
+
+
 
 
 
