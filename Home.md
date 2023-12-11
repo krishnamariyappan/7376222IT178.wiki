@@ -31,20 +31,24 @@
 output
 <img width="960" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/0b9bff16-714b-454d-8dba-8297b90d626b">
 
+
 8.Insatalling a mongodb compass
 
 <img width="927" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/4e67473d-862f-4fad-b1fd-8267224181f2">
 
 <img width="944" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/7e9b05ea-70c9-42e0-ae5c-47d655fa9878">
 
+
 9.creating a database in mongodb
 
 <img width="867" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/7c1cb962-1d49-4d3c-af79-f9545d47d313">
+
 
 10.insert a data
 
 <img width="959" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/db99a9c8-5123-4ed2-9a19-2e6eb60c83b7">
 <img width="960" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/a3733cf0-1ed5-4a2c-be5e-8afcd6c749bd">
+
 
 11.creating a nodejs-express-mongodb and creating a package.json
 
@@ -54,9 +58,21 @@ npm install mongoose --save
 
 <img width="960" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/d14f09ed-046b-4fd9-9743-3cb491b518e5">
 
+
 12.print name and roll no in express(backend)
 
 <img width="960" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/fcfae4a2-bb6c-4b71-be16-a628092393bb">
+
+
+13.to connect a express and mongodb
+
+<img width="960" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/112520f3-70c6-4917-9c3f-98de14f71bbd">
+
+14.USING POSTMAN TOOL
+
+<img width="691" alt="image" src="https://github.com/krishnamariyappan/7376222IT178/assets/149256605/f4574aae-8b31-4a4d-bdf6-8bb0d00137c1">
+  
+
 
 
 
